@@ -1,22 +1,24 @@
-👋 Hi, I’m Harsh Vibhor
+👋 Hey — I’m Harsh Vibhor
 
-💻 I’m currently focusing on:
+I’m on a journey to level up my skills, build cool stuff, and prepare for placements 🚀
 
-🔹 C++ DSA & LeetCode
+🔥 What I’m working on right now
 
-🔹 System Design & CS Fundamentals
+💡 C++ DSA & LeetCode
 
-🔹 Building projects for placements
+🧠 CS Fundamentals & System Design
 
-🛠️ Tech I work with
+🛠️ Personal projects (learning by building!)
+
+🛠 Tech I use
 
 Problem Solving
 
-C++ (DSA, LeetCode)
+C++ (DSA + LeetCode)
 
 Development
 
-🌐 HTML, CSS, JavaScript
+🌐 HTML • CSS • JavaScript
 
 ⚛️ React
 
@@ -24,14 +26,21 @@ Development
 
 💾 MySQL
 
-📫 Reach me
+🤓 A few fun facts about me
+
+⭐ I actually enjoy debugging (most of the time 😄)
+
+🏃‍♂️ I like improving myself a little every day
+
+☕ Code + music = perfect workflow
+
+📬 Let’s connect
 
 🔗 LinkedIn: https://www.linkedin.com/in/harsh-vibhor
 
 📸 Instagram: https://www.instagram.com/vibhor.h/
 
-🚀 Learning, building, improving — one step at a time.
-
+Always learning. Always curious. Thanks for visiting! ✨
 <!--
 **Harsh-Vibhor/Harsh-Vibhor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
