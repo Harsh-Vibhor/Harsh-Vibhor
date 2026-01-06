@@ -18,13 +18,7 @@ C++ (DSA + LeetCode)
 
 Development
 
-🌐 HTML • CSS • JavaScript
-
-⚛️ React
-
-🟢 Node.js
-
-💾 MySQL
+For development, I work with 🌐 HTML • CSS • JavaScript ⚛️ React 🟢 Node.js 💾 MySQL
 
 🤓 A few fun facts about me
 
